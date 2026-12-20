@@ -1,0 +1,47 @@
+[
+ {
+  "date": "teste-1",
+  "pilar": "Sites",
+  "lines": [
+   "Sua empresa merece",
+   "um <span>site que funciona</span>"
+  ],
+  "blocks": [
+   "Site institucional rápido, bonito e fácil de achar no Google.",
+   "Feito sob medida, sem modelo pronto.",
+   "Você acompanha cada etapa até o ar."
+  ],
+  "caption": "Sua empresa merece um site que funciona.\n\nNa Kenaro, cada site é feito sob medida: rápido, bonito e fácil de achar no Google. Você acompanha cada etapa até ele ir ao ar.\n\nFale com a gente: kenaro.com.br\n\n#Kenaro #Sites #DesenvolvimentoWeb #SiteInstitucional #PequenasEmpresas",
+  "fundo": "sistemas/fundo-30-fundo-neutro.png"
+ },
+ {
+  "date": "teste-2",
+  "pilar": "Sistemas",
+  "lines": [
+   "Ainda controla tudo",
+   "<span>na planilha?</span>"
+  ],
+  "blocks": [
+   "Um sistema feito para o jeito que a sua empresa trabalha.",
+   "Acesso de qualquer lugar, com cada pessoa no seu login.",
+   "Menos retrabalho, menos informação perdida."
+  ],
+  "caption": "Ainda controla tudo na planilha?\n\nA Kenaro cria sistemas sob medida, feitos para o jeito que a sua empresa trabalha: acesso de qualquer lugar, cada pessoa com seu login e menos informação perdida.\n\nFale com a gente: kenaro.com.br\n\n#Kenaro #Sistemas #SoftwareSobMedida #Automação #Gestão",
+  "fundo": "sistemas/fundo-16-planilha-vira-dashboard.png"
+ },
+ {
+  "date": "teste-3",
+  "pilar": "Sistemas",
+  "lines": [
+   "Tarefa repetida,",
+   "<span>o sistema faz</span>"
+  ],
+  "blocks": [
+   "Relatórios, avisos e cadastros que se fazem sozinhos.",
+   "Integração com WhatsApp, e-mail e o que você já usa.",
+   "Sua equipe fica com o que importa."
+  ],
+  "caption": "Tarefa repetida, o sistema faz.\n\nRelatórios, avisos e cadastros que se fazem sozinhos, ligados ao WhatsApp, ao e-mail e ao que a sua empresa já usa. Sua equipe fica com o que importa.\n\nFale com a gente: kenaro.com.br\n\n#Kenaro #Automação #Sistemas #Produtividade #Tecnologia",
+  "fundo": "sistemas/fundo-23-esteira-automacao.png"
+ }
+]
