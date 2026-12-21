@@ -1,0 +1,13 @@
+[
+ {"tipo": "carrossel", "date": "2026-12-29", "pilar": "Sites", "title": "4 sinais de que seu site precisa de atenção", "fundo": "sistemas/fundo-22-celular-e-notebook-integrados.png",
+  "lines": ["4 sinais de que", "seu site precisa", "de <span>atenção</span>"],
+  "subtitulo": "Confira se algum deles aparece no seu.",
+  "dicas": [
+   {"titulo": "Demora para abrir", "texto": "Se a página leva vários segundos para carregar, muita gente desiste antes de ver o que você oferece."},
+   {"titulo": "Fica ruim no celular", "texto": "Texto pequeno, botão difícil de tocar e foto cortada afastam quem acessa pelo telefone."},
+   {"titulo": "Ninguém acha no Google", "texto": "Sem título, descrição e dados da empresa bem preenchidos, o site fica escondido nas buscas."},
+   {"titulo": "Informação desatualizada", "texto": "Telefone antigo, serviço que não existe mais ou preço velho passam a impressão de empresa parada."}
+  ],
+  "fechamento": ["Seu site tem algum", "<span>desses sinais?</span>"],
+  "caption": "4 sinais de que o seu site precisa de atenção:\n\n1. Demora para abrir.\n2. Fica ruim no celular.\n3. Ninguém acha no Google.\n4. Informação desatualizada.\n\nArraste para ver cada um e salve o post para conferir depois. Na Kenaro, cada site é feito sob medida, rápido e pensado para o celular.\n\nFale com a gente: kenaro.com.br\n\n#Kenaro #Sites #DicaDeSite #SiteInstitucional #PequenasEmpresas"}
+]
