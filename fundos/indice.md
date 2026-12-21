@@ -18,4 +18,10 @@ Usar no campo "fundo" do post, com o caminho relativo a fundos/. Não repetir o 
 - sistemas/fundo-29-equipe-de-cima.png: equipe usando um sistema só
 - sistemas/fundo-30-fundo-neutro.png: coringa, qualquer post
 
-## sites/ (fundo-01 a fundo-15, ainda não chegaram)
+## sites/ (fundo-01 a fundo-15, ainda não chegaram: estão no PC do Marcos)
+
+## datas/ (fundo-31 a fundo-38, prompts prontos em prompts.md, imagens ainda não chegaram)
+Sem imagem, o post de data comemorativa usa o fundo liso com "enfeite": "estrelas".
+
+## carrossel/ (fundo-39 a fundo-45, prompts prontos em prompts.md, imagens ainda não chegaram)
+Só a capa do carrossel usa fundo. Enquanto não chegam, use um de sistemas/ que combine ou fundo-30.
