@@ -45,6 +45,7 @@ POSTS JÁ PRONTOS (aprovados pelo Marcos; envie como estão, não crie outro par
 - semana-21-12/: 9h de 21, 22, 23 e 24/12/2026.
 - datas-comemorativas/: 9h de 25/12/2026 (Natal) e 01/01/2027 (Ano Novo).
 - carrossel-29-12/: carrossel das 18h de 29/12/2026 (imagens <date>-18-1.jpg a -18-6.jpg e <date>-18-story.jpg).
+- Esses três também ficaram de reserva no próprio site: se o calendário não tiver post nessas datas, o site publica a versão aprovada sozinho. Mesmo assim, cadastre-os, para aparecerem no GET /api/estado.
 
 PASSOS
 1. Clone, GET /api/conta e GET /api/estado. Se faltar no calendário algum post já pronto (acima) com data de hoje ou futura, envie primeiro.
